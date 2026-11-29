@@ -1,0 +1,105 @@
+“New Grad” variants (same role, different punctuation)
+Software Engineer - New Grad
+Software Engineer – New Grad (en dash; some search engines treat it differently from “-”)
+Software Engineer, New Grad
+Software Engineer (New Grad)
+Software Engineer: New Grad
+Software Engineer | New Grad
+New Grad Software Engineer
+Software Engineer - New Graduate
+Software Engineer, New Graduate
+New Graduate Software Engineer
+Software Engineer - New Grad 2027
+Software Engineer, New Grad (2027 Start)
+Software Engineer - New Grad (Master’s / MS)
+Software Engineer - New Grad (BS/MS)
+2. University / early-career wording
+Software Engineer - University Graduate
+Software Engineer, University Grad
+University Graduate Software Engineer
+Software Engineer - Recent Graduate
+Software Engineer - Recent College Graduate (RCG)
+Software Engineer - Early Career
+Software Engineer, Early Career
+Early Career Software Engineer
+Software Engineer - Entry Level
+Entry-Level Software Engineer
+Entry Level Software Developer
+Software Engineer - Class of 2026
+Software Engineer - Class of 2027
+Graduate Software Engineer
+Software Engineer - Campus Hire
+Software Engineer - University Programs
+3. Level-based titles (these often don’t say “new grad”)
+Software Engineer I
+Software Engineer 1
+Software Engineer - Level I
+SWE I
+Software Development Engineer I
+SDE I / SDE 1 / SDE-1
+Software Developer I
+Software Engineer L1
+Software Engineer (Level 1)
+Member of Technical Staff I / MTS 1
+Associate Member of Technical Staff
+Engineer I - Software
+4. “Junior” and “Associate” titles
+Junior Software Engineer
+Jr. Software Engineer
+Jr Software Developer
+Junior Software Developer
+Associate Software Engineer
+Associate Software Developer
+Software Engineer - Associate
+Associate Engineer - Software
+5. Full-stack titles
+Full Stack Engineer - New Grad
+Full-Stack Engineer, New Grad
+Full Stack Software Engineer (New Grad)
+New Grad Full Stack Engineer
+Junior Full Stack Developer
+Junior Full-Stack Developer
+Jr. Full Stack Engineer
+Entry Level Full Stack Developer
+Associate Full Stack Engineer
+Full Stack Developer I
+Full Stack Engineer I
+Software Engineer - Full Stack (Entry Level)
+Software Engineer I, Full Stack
+Software Engineer, Full-Stack - Early Career
+Fullstack Developer (Junior), written as one word
+Full Stack Web Developer - Entry Level
+Software Engineer - Web (New Grad)
+6. Related titles that are often the same job
+Application Developer I
+Associate Application Developer
+Web Developer I
+Junior Web Developer
+Programmer Analyst
+Technology Analyst (common at banks)
+Software Engineer Analyst
+Engineering Analyst - Software
+Software Engineer - Rotational Program
+Technology Development Program (TDP)
+Software Engineer Apprentice / Residency
+Backend Engineer - New Grad
+Frontend Engineer - New Grad
+Product Engineer - New Grad
+Software Engineer - AI/ML (New Grad)
+7. Search strings you can paste
+
+LinkedIn / Google boolean (broad):
+
+("software engineer" OR "software developer" OR "full stack" OR "full-stack" OR "fullstack") AND ("new grad" OR "new graduate" OR "university grad" OR "early career" OR "entry level" OR "entry-level" OR "recent graduate" OR "junior" OR "associate")
+
+Level-based (catches postings that never say “new grad”):
+
+("Software Engineer I" OR "Software Engineer 1" OR "SDE I" OR "SDE 1" OR "Software Development Engineer I" OR "Developer I" OR "Engineer I")
+
+Google search across job boards:
+
+site:boards.greenhouse.io OR site:jobs.lever.co OR site:myworkdayjobs.com "software engineer" ("new grad" OR "early career" OR "2027")
+
+Exclude senior roles:
+
+NOT (senior OR sr OR staff OR principal OR lead OR "II" OR "III" OR manager)

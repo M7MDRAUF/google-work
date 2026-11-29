@@ -1,0 +1,6 @@
+{
+  "name": "Puget Corridor Job Discovery",
+  "description": "Local-first evidence-grounded job discovery system for Sound Transit Link 1 and 2 Line corridors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

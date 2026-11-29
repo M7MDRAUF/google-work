@@ -1,0 +1,741 @@
+{
+  "gtfs_feed_url": "https://www.soundtransit.org/GTFS-rail/40_gtfs.zip",
+  "gtfs_feed_version": "SC-Fall-2026.6",
+  "gtfs_valid_from": "20261101",
+  "gtfs_valid_to": "20270326",
+  "thresholds": {
+    "tier_1_direct_miles": 3.0,
+    "tier_2_adjacent_miles": 10.0,
+    "tier_2_max_transit_minutes": 45,
+    "tier_3_extended_miles": 15.0,
+    "tier_3_max_transit_minutes": 60
+  },
+  "municipalities": [
+    "Seattle, WA",
+    "Lynnwood, WA",
+    "Mountlake Terrace, WA",
+    "Shoreline, WA",
+    "Tukwila, WA",
+    "SeaTac, WA",
+    "Des Moines, WA",
+    "Federal Way, WA",
+    "Bellevue, WA",
+    "Redmond, WA",
+    "Mercer Island, WA"
+  ],
+  "seattle_neighborhoods": [
+    "Northgate",
+    "Roosevelt",
+    "University District",
+    "U District",
+    "University of Washington",
+    "UW",
+    "Capitol Hill",
+    "Downtown Seattle",
+    "Westlake",
+    "Pioneer Square",
+    "Chinatown-International District",
+    "International District/Chinatown",
+    "CID",
+    "SODO",
+    "Beacon Hill",
+    "Mount Baker",
+    "Columbia City",
+    "Othello",
+    "NewHolly",
+    "Rainier Beach",
+    "Pinehurst",
+    "Judkins Park"
+  ],
+  "eastside_subareas": [
+    "Downtown Bellevue",
+    "East Main",
+    "Wilburton",
+    "Spring District",
+    "BelRed",
+    "Bel-Red",
+    "Overlake",
+    "Overlake Village",
+    "Downtown Redmond",
+    "Marymoor",
+    "Marymoor Village",
+    "Redmond Technology"
+  ],
+  "vague_locations": [
+    "Greater Seattle Area",
+    "Puget Sound",
+    "Eastside",
+    "Seattle Metropolitan Area",
+    "Washington",
+    "Remote",
+    "Multiple Locations"
+  ],
+  "stations": [
+    {
+      "station_id": "C03",
+      "name": "Westlake",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.611572,
+      "lon": -122.33672,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Westlake",
+        "Downtown Seattle"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C05",
+      "name": "Symphony",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.60781,
+      "lon": -122.33602,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Symphony",
+        "University Street"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C07",
+      "name": "Pioneer Square",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.60256,
+      "lon": -122.331216,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Pioneer Square"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C09",
+      "name": "Int'l Dist/Chinatown",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.598355,
+      "lon": -122.327992,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "International District/Chinatown",
+        "Chinatown-International District",
+        "CID"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C13",
+      "name": "Stadium",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.591108,
+      "lon": -122.327172,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Stadium"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C15",
+      "name": "SODO",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.581074,
+      "lon": -122.32739,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "SODO",
+        "SoDo"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C19",
+      "name": "Beacon Hill",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.579328,
+      "lon": -122.311533,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Beacon Hill"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C23",
+      "name": "Mount Baker",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.57655,
+      "lon": -122.297679,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Mount Baker",
+        "Mt Baker"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C25",
+      "name": "Columbia City",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.559733,
+      "lon": -122.292692,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Columbia City"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C27",
+      "name": "Othello",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.537987,
+      "lon": -122.281563,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Othello",
+        "NewHolly"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C29",
+      "name": "Rainier Beach",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.522394,
+      "lon": -122.279391,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Rainier Beach"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C35",
+      "name": "Tukwila Int'l Blvd",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.464031,
+      "lon": -122.287996,
+      "municipality": "Tukwila, WA",
+      "aliases": [
+        "Tukwila International Boulevard",
+        "Tukwila"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "C37",
+      "name": "SeaTac/Airport",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.445381,
+      "lon": -122.296898,
+      "municipality": "SeaTac, WA",
+      "aliases": [
+        "SeaTac/Airport",
+        "Sea-Tac",
+        "SeaTac"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E01",
+      "name": "Judkins Park",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.590299,
+      "lon": -122.304508,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Judkins Park"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E07",
+      "name": "Mercer Island",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.588198,
+      "lon": -122.233232,
+      "municipality": "Mercer Island, WA",
+      "aliases": [
+        "Mercer Island"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E09",
+      "name": "South Bellevue",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.586556,
+      "lon": -122.190396,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "South Bellevue"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E11",
+      "name": "East Main",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.608188,
+      "lon": -122.191147,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "East Main",
+        "Downtown Bellevue"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E15",
+      "name": "Bellevue Downtown",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.615223,
+      "lon": -122.192084,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "Bellevue Downtown",
+        "Downtown Bellevue"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E19",
+      "name": "Wilburton",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.617967,
+      "lon": -122.183762,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "Wilburton"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E21",
+      "name": "Spring District",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.623773,
+      "lon": -122.178573,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "Spring District"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E23",
+      "name": "BelRed",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.624448,
+      "lon": -122.16564,
+      "municipality": "Bellevue, WA",
+      "aliases": [
+        "BelRed",
+        "Bel-Red"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E25",
+      "name": "Overlake Village",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.63631,
+      "lon": -122.13892,
+      "municipality": "Redmond, WA",
+      "aliases": [
+        "Overlake Village",
+        "Overlake"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E27",
+      "name": "Redmond Technology",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.644842,
+      "lon": -122.133628,
+      "municipality": "Redmond, WA",
+      "aliases": [
+        "Redmond Technology",
+        "Microsoft Redmond"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E29",
+      "name": "Marymoor Village",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.667263,
+      "lon": -122.1098,
+      "municipality": "Redmond, WA",
+      "aliases": [
+        "Marymoor Village",
+        "Marymoor"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "E31",
+      "name": "Downtown Redmond",
+      "lines": [
+        "2 Line"
+      ],
+      "corridor": "eastside",
+      "status": "open",
+      "lat": 47.671645,
+      "lon": -122.11848,
+      "municipality": "Redmond, WA",
+      "aliases": [
+        "Downtown Redmond",
+        "Redmond"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N03",
+      "name": "Capitol Hill",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "central",
+      "status": "open",
+      "lat": 47.61906,
+      "lon": -122.320195,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Capitol Hill"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N05",
+      "name": "Univ of Washington",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.649815,
+      "lon": -122.303763,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "University of Washington",
+        "UW",
+        "Univ of Washington"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N07",
+      "name": "U District",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.660301,
+      "lon": -122.314132,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "U District",
+        "University District"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N09",
+      "name": "Roosevelt",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.676595,
+      "lon": -122.315976,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Roosevelt"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N11",
+      "name": "Northgate",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.703028,
+      "lon": -122.32829,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Northgate"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N13",
+      "name": "Pinehurst",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.724043,
+      "lon": -122.323851,
+      "municipality": "Seattle, WA",
+      "aliases": [
+        "Pinehurst",
+        "Northgate South",
+        "130th"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N15",
+      "name": "Shoreline South/148th",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.736095,
+      "lon": -122.325227,
+      "municipality": "Shoreline, WA",
+      "aliases": [
+        "Shoreline South/148th",
+        "Shoreline South"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N17",
+      "name": "Shoreline North/185th",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.764067,
+      "lon": -122.322889,
+      "municipality": "Shoreline, WA",
+      "aliases": [
+        "Shoreline North/185th",
+        "Shoreline North"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N19",
+      "name": "Mountlake Terrace",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.785057,
+      "lon": -122.314788,
+      "municipality": "Mountlake Terrace, WA",
+      "aliases": [
+        "Mountlake Terrace"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "N23",
+      "name": "Lynnwood City Center",
+      "lines": [
+        "1 Line",
+        "2 Line"
+      ],
+      "corridor": "north",
+      "status": "open",
+      "lat": 47.815637,
+      "lon": -122.294779,
+      "municipality": "Lynnwood, WA",
+      "aliases": [
+        "Lynnwood City Center"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "S01",
+      "name": "Angle Lake",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.422703,
+      "lon": -122.297714,
+      "municipality": "SeaTac, WA",
+      "aliases": [
+        "Angle Lake",
+        "Des Moines"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "S03",
+      "name": "Kent Des Moines",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.389552,
+      "lon": -122.294399,
+      "municipality": "Des Moines, WA",
+      "aliases": [
+        "Kent Des Moines",
+        "Des Moines"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "S05",
+      "name": "Star Lake",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.359388,
+      "lon": -122.297391,
+      "municipality": "Kent, WA",
+      "aliases": [
+        "Star Lake",
+        "Federal Way"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    },
+    {
+      "station_id": "S07",
+      "name": "Federal Way Downtown",
+      "lines": [
+        "1 Line"
+      ],
+      "corridor": "south",
+      "status": "open",
+      "lat": 47.315903,
+      "lon": -122.303829,
+      "municipality": "Federal Way, WA",
+      "aliases": [
+        "Federal Way Downtown",
+        "Federal Way"
+      ],
+      "gtfs_feed_version": "SC-Fall-2026.6"
+    }
+  ]
+}
